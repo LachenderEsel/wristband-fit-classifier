@@ -1,0 +1,7 @@
+# Daten und Modelle nicht ins Git
+data/
+486fe563-6116-423f-b574-7572fddd328a.jpg
+models/
+.venv/
+__pycache__/
+.ipynb_checkpoints/
