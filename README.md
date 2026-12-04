@@ -1,13 +1,23 @@
 ﻿# Wristband Fit Classifier
 
-Machine Learning erkennt, ob ein Armband mit Infrarot- und Lichtsensoren richtig ausgerichtet ist.
+Machine-Learning-Projekt, das erkennt, ob ein Sensor-Armband richtig ausgerichtet ist.
 
-## Daten
-Sensordaten (IR + Licht) aus einem Projekt eines Freundes. Nicht im Repo enthalten.
+## Hintergrund
+Das Armband misst mit Infrarot- und Lichtsensoren. Sitzt es verrutscht oder verdreht,
+verändern sich die Signale deutlich – und damit die Qualität der Messung.
+Ziel ist, eine falsche Ausrichtung automatisch aus den Sensordaten zu erkennen.
 
-## Aufbau
-- `data/raw/` – Rohdaten (unverändert)
-- `data/processed/` – bereinigte Daten
+## Vorgehen
+1. Sensordaten erkunden und visualisieren
+2. Signale bereinigen und Merkmale ableiten
+3. Klassifikationsmodell trainieren und bewerten
+4. Ergebnisse auswerten und darstellen
+
+## Projektstruktur
+- `data/` – Sensordaten (nicht im Repository enthalten)
 - `notebooks/` – Analyse und Experimente
-- `src/` – Code
-- `reports/figures/` – Grafiken
+- `src/` – Code für Datenaufbereitung und Modelle
+- `reports/figures/` – Grafiken und Ergebnisse
+
+## Status
+In Arbeit.
